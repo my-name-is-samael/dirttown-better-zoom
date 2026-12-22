@@ -1,0 +1,5 @@
+mod.name = BetterZoom
+zoom_in.label = Zoom in
+zoom_in.desc = Moves the camera closer, like the mouse wheel. On foot and in the machines.
+zoom_out.label = Zoom out
+zoom_out.desc = Moves the camera further, like the mouse wheel. On foot and in the machines.

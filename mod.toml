@@ -1,0 +1,15 @@
+# BetterZoom: the mouse wheel zooms the camera on foot, as in the machines.
+name = "BetterZoom"
+version = "1.0.0"
+author = "TontonSamael"
+description = "Zoom the camera on foot with the mouse wheel, as in the machines. The zoom is saved. With Mod Controls, zoom in and zoom out can also be bound to keys or gamepad buttons, on foot and in the machines."
+loader = "4.1.1"
+enabled = true
+game = ["8bc760ee0dcf"]
+needs = ["better_zoom.dll"]
+events = ["frame"]
+
+[[setting]]
+name = "zoom"
+default = "1.0"
+help = "The on-foot camera distance, as a multiple of the game's own (0.5 to 1.25)."

@@ -1,0 +1,5 @@
+mod.name = BetterZoom
+zoom_in.label = Zoomer
+zoom_in.desc = Rapproche la caméra, comme la molette. À pied et en engin.
+zoom_out.label = Dézoomer
+zoom_out.desc = Éloigne la caméra, comme la molette. À pied et en engin.
