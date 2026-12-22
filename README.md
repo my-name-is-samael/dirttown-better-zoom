@@ -2,6 +2,8 @@
 
 A mod for Dirt Town: zoom the camera on foot with the mouse wheel, as the game already lets you do in the machines.
 
+![the mod's preview image](assets/preview.webp)
+
 ## Features
 - The mouse wheel moves the camera closer or further while you are on foot.
 - The zoom is saved.
